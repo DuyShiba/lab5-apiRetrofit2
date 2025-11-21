@@ -11,7 +11,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.lab5_moblie"
+        applicationId = "com.mobile.lab5Api"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
